@@ -1,0 +1,123 @@
+/* Reset and Body Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: none; /* Hides the default system cursor */
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+
+/* --- CURSOR STYLES (Fixed) --- */
+
+.cursor-small {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background-color: #fff;
+  border-radius: 50%;
+  pointer-events: none; /* Ensures clicks pass through */
+  z-index: 9999;
+  
+  /* THIS CENTERS THE CURSOR ON THE MOUSE */
+  transform: translate(-50%, -50%);
+}
+
+.cursor-big {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  
+  /* THIS CENTERS THE CURSOR ON THE MOUSE */
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s; /* Smooth sizing if you animate later */
+}
+
+/* --- LAYOUT STYLES --- */
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  min-height: 100vh;
+}
+
+.header-title {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.jobs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.job-card {
+  background: #222;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  background: #2a2a2a;
+  border-color: #555;
+  transform: translateY(-5px);
+}
+
+.job-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.company {
+  color: #aaa;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.salary {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.apply-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: none; /* Keep custom cursor visible over button */
+  transition: background 0.3s;
+}
+
+.apply-btn:hover {
+  background-color: #ccc;
+}

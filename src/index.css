@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #f8fafc; /* Slate-50 */
+  color: #1e293b; /* Slate-800 */
+  cursor: none; /* Hide default cursor */
+}
+
+/* Revert cursor for mobile */
+@media (max-width: 768px) {
+  body { cursor: auto; }
+}
+
+/* Interactive elements need to show they are clickable via the custom cursor logic */
+.interactive {
+  cursor: none; 
+}
