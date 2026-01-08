@@ -6,17 +6,17 @@
 
 body {
   margin: 0;
-  background-color: #f8fafc; /* Slate-50 */
-  color: #1e293b; /* Slate-800 */
-  cursor: none; /* Hide default cursor */
+  background-color: #f8fafc; 
+  color: #1e293b; 
+  cursor: none; 
 }
 
-/* Revert cursor for mobile */
+
 @media (max-width: 768px) {
   body { cursor: auto; }
 }
 
-/* Interactive elements need to show they are clickable via the custom cursor logic */
+
 .interactive {
   cursor: none; 
 }

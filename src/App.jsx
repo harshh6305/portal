@@ -10,22 +10,22 @@ function App() {
 
   return (
     <JobProvider>
-      {/* Added 'flex flex-col' to handle footer positioning */}
+      {}
       <div className="min-h-screen bg-slate-50 selection:bg-primary-100 selection:text-primary-700 font-sans flex flex-col">
         <CustomCursor />
         <Navbar />
         
-        {/* 'flex-grow' pushes the footer down if content is short */}
+        {}
         <div className="flex-grow">
           <AnimatePresence mode="wait">
             <Routes location={location} key={location.pathname}>
               <Route path="/" element={<Home />} />
-              {/* Add more routes here later, e.g., <Route path="/jobs/:id" element={<JobDetails />} /> */}
+              {}
             </Routes>
           </AnimatePresence>
         </div>
 
-        {/* --- Footer Added Here --- */}
+        {}
         <footer className="w-full py-6 text-center text-slate-500 text-sm border-t border-slate-200 bg-white/50 backdrop-blur-sm">
             <p>
               Designed by <span className="font-bold text-primary-600">Harshit Rajoriya</span>

@@ -1,9 +1,9 @@
-/* Reset and Body Settings */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  cursor: none; /* Hides the default system cursor */
+  cursor: none; 
 }
 
 body {
@@ -13,7 +13,7 @@ body {
   overflow-x: hidden;
 }
 
-/* --- CURSOR STYLES (Fixed) --- */
+
 
 .cursor-small {
   position: fixed;
@@ -21,10 +21,10 @@ body {
   height: 10px;
   background-color: #fff;
   border-radius: 50%;
-  pointer-events: none; /* Ensures clicks pass through */
+  pointer-events: none; 
   z-index: 9999;
   
-  /* THIS CENTERS THE CURSOR ON THE MOUSE */
+  
   transform: translate(-50%, -50%);
 }
 
@@ -37,12 +37,12 @@ body {
   pointer-events: none;
   z-index: 9998;
   
-  /* THIS CENTERS THE CURSOR ON THE MOUSE */
+ 
   transform: translate(-50%, -50%);
-  transition: width 0.3s, height 0.3s; /* Smooth sizing if you animate later */
+  transition: width 0.3s, height 0.3s;  
 }
 
-/* --- LAYOUT STYLES --- */
+
 
 .main-container {
   display: flex;
@@ -114,7 +114,7 @@ body {
   border: none;
   border-radius: 6px;
   font-weight: bold;
-  cursor: none; /* Keep custom cursor visible over button */
+  cursor: none; 
   transition: background 0.3s;
 }
 

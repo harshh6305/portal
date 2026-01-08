@@ -21,7 +21,7 @@ const Home = () => {
       exit={{ opacity: 0 }}
       className="max-w-7xl mx-auto px-6 py-12"
     >
-      {/* Hero Section */}
+      {}
       <div className="text-center mb-16 max-w-3xl mx-auto">
         <motion.h1 
           initial={{ y: -20, opacity: 0 }}
@@ -41,7 +41,7 @@ const Home = () => {
           Browse thousands of job openings.
         </p>
         
-        {/* Search Bar */}
+        {}
         <div className="flex flex-col md:flex-row gap-4 bg-white p-3 rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-100">
           <div className="flex-1 flex items-center px-4 gap-3 border-b md:border-b-0 md:border-r border-slate-100 pb-3 md:pb-0">
             <Search className="text-slate-400" size={20} />
@@ -58,7 +58,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Grid Header */}
+      {}
       <div className="flex justify-between items-center mb-8">
         <h2 className="text-2xl font-bold text-slate-900">Recommended Jobs</h2>
         <button className="flex items-center gap-2 text-slate-600 font-medium hover:text-primary-600 interactive px-4 py-2 hover:bg-slate-100 rounded-lg transition-colors">
@@ -66,7 +66,7 @@ const Home = () => {
         </button>
       </div>
 
-      {/* Job Grid */}
+      {}
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {filteredJobs.length > 0 ? (
           filteredJobs.map((job) => (
